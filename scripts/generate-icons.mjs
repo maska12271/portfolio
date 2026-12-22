@@ -51,7 +51,7 @@ const ogSvg = Buffer.from(
             font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="44" font-weight="700"
             letter-spacing="-2" fill="url(#ink)">MZ</text>
         <text x="82" y="330" font-family="'JetBrains Mono','Consolas',monospace" font-size="26" font-weight="500"
-            letter-spacing="6" fill="#7C74FF">FRONTEND DEVELOPER</text>
+            letter-spacing="6" fill="#7C74FF">FRONTEND / FULL-STACK DEVELOPER</text>
         <text x="80" y="418" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="84" font-weight="700"
             letter-spacing="-3" fill="#F0F0FF">Mihhail Zolotarjov</text>
         <text x="82" y="478" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="32" font-weight="400"
