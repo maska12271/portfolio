@@ -63,7 +63,8 @@ The repo name must match the Vite `base` path.
 
 | What | Where |
 | --- | --- |
-| Projects | `src/data/projects.js` |
+| Projects (names, stack, links) | `src/data/projects.js` |
+| Project descriptions | `projects.items` in `src/i18n/en.js`, `et.js`, `ru.js` |
 | Skills / experience / socials / CV / testimonial | `src/data/profile.js` |
 | Text in 3 languages | `src/i18n/en.js`, `et.js`, `ru.js` |
 | Colors / theme tokens | `src/index.css` (CSS variables) + `tailwind.config.js` |

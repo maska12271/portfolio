@@ -1,38 +1,18 @@
 // src/data/projects.js
+// taglines and descriptions live in i18n: projects.items.<id>
 const projects = [
     {
         id: "hours",
-        name: "Hours",
-        tagline: "Workforce management and time tracking platform",
-        description:
-            "A commercial workforce management platform I have been working on for more than a year at Erply. " +
-            "The product covers time tracking, scheduling, absences, HR processes, and manager/employee workflows. " +
-            "I work on major product features across the platform, including dashboards for managers and workers, " +
-            "an assets module with assignment and return flows plus email notifications, a built-in user chat, " +
-            "announcements and custom polls/forms, and a full absence management system with flexible absence types, " +
-            "request approval flows, balance calculation, and direct absence entry. " +
-            "I also work on mobile design adaptation, debugging, and general product improvements. " +
-            "The project is built with ERPLY's server-side rendering language GoERP, which is based on Go.",
-        stack: [
-            "GoERP",
-            "Go-based SSR",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Responsive Design",
-            "Email Notifications",
-        ],
+        name: "Hours24",
+        stack: ["GoERP", "Go-based SSR", "HTML", "CSS", "JavaScript", "SQL", "Responsive Design"],
         github: "",
         demo: "https://www.hours24.com/et",
         privateProject: true,
-        company: "Erply",
+        company: "Erply / Hours OÜ",
     },
     {
         id: "tender",
         name: "Skladdo",
-        tagline: "SaaS platform for wholesale & distribution businesses",
-        description:
-            "A live SaaS product for trading companies, bringing products, inventory, orders, invoices, tenders, and suppliers together in one system. Features include multi-warehouse inventory with lot and expiry tracking, sales and purchase orders with PDF invoicing, multi-part tender management, supplier outreach, free warehouse-partner accounts, and granular per-user permissions. Built with a Spring Boot REST API (Java 21, JWT auth, role-based access control) and a React + Vite + Tailwind CSS frontend.",
         stack: [
             "Java 21",
             "Spring Boot",
@@ -53,11 +33,30 @@ const projects = [
         current: true,
     },
     {
+        id: "tallquiz",
+        name: "TallQuiz",
+        stack: ["Svelte", "SvelteKit", "TypeScript", "Tailwind CSS", "Stripe", "MapLibre"],
+        github: "",
+        demo: "https://tallquiz.ee",
+        privateProject: true,
+    },
+    {
+        id: "rendify",
+        name: "Rendify",
+        stack: ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
+        github: "https://github.com/rakenduste-programmeerimine-2025/rendify",
+        demo: "",
+    },
+    {
+        id: "bib-keypet",
+        name: "Bib-KeyPet",
+        stack: ["C", "LVGL", "ESP-IDF", "Flutter", "Kotlin", "Bluetooth LE", "Claude Code"],
+        github: "https://github.com/maska12271/Bib-KeyPet",
+        demo: "",
+    },
+    {
         id: "koolbet",
         name: "Koolbet",
-        tagline: "Sports betting and online casino platform",
-        description:
-            "My first large commercial frontend project in the betting and online gaming domain. I worked on account and settings pages, debugging, redesign tasks, mobile adaptation, and payout check printing for different printer setups. The project is no longer active for me, and the source code is private.",
         stack: ["React", "JavaScript", "Redux", "REST API", "HTML", "SCSS", "Responsive Design"],
         github: "",
         demo: "",
@@ -66,9 +65,6 @@ const projects = [
     {
         id: "crash-crash",
         name: "Crash Crash",
-        tagline: "Casino-only gaming platform built from scratch",
-        description:
-            "A side project related to Koolbet, focused on online casino games only. I built the frontend alone from scratch, including the overall layout, game list page, and account pages such as profile data, withdrawal, balance refill, and balance history. The project is no longer active, and the code is private.",
         stack: ["React", "JavaScript", "Redux", "REST API", "Git", "HTML", "SCSS", "Responsive Design"],
         github: "",
         demo: "",
@@ -77,9 +73,6 @@ const projects = [
     {
         id: "portfolio",
         name: "Portfolio",
-        tagline: "Personal site & experiments",
-        description:
-            "This portfolio itself, showcasing projects, experience, and design experiments using modern React, Vite, and Tailwind CSS, with full Estonian / English / Russian translations and light/dark theming.",
         stack: ["React", "Vite", "Tailwind CSS", "Framer Motion"],
         github: "https://github.com/maska12271/portfolio",
         demo: "",

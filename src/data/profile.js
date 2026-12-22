@@ -5,7 +5,8 @@ export const skills = {
     frontend: [
         "React",
         "Next.js",
-        "React Router v7",
+        "Svelte",
+        "React Router",
         "JavaScript",
         "TypeScript",
         "HTML",
@@ -13,17 +14,26 @@ export const skills = {
         "Tailwind CSS",
         "SCSS",
         "Redux",
-        "React SSR / CSR",
+        "Responsive Design",
     ],
-    backend: ["Java", "Spring Boot", "GoERP (SSR)", "Query", "REST API"],
-    tools: ["Git", "Figma", "AI tools", "Claude Code", "C#", "Python"],
+    backend: [
+        "SQL",
+        "PostgreSQL",
+        "Supabase",
+        "Java",
+        "Spring Boot",
+        "GoERP (SSR)",
+        "REST API",
+        "Automations",
+    ],
+    tools: ["Git", "Figma", "Code Review", "Claude Code", "Codex"],
 };
 
 // keys point at i18n
 export const experience = [
     {
         id: "erply",
-        company: "Erply",
+        company: "Erply / Hours OÜ",
         roleKey: "exp_erply_role",
         period: "Feb 2025 — Jun 2026",
         current: false,

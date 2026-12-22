@@ -5,7 +5,7 @@ import { useTranslation } from "../../hooks/useTranslation.jsx";
 
 export default function ProjectCard({ project }) {
     const { t } = useTranslation();
-    const { name, tagline, description, stack, github, demo, privateProject, current } = project;
+    const { id, name, stack, github, demo, privateProject, current } = project;
 
     const hasGithub = github && (typeof github === "string" ? github : github.frontend || github.backend);
 
@@ -37,8 +37,8 @@ export default function ProjectCard({ project }) {
                 </div>
             </div>
 
-            <p className="mt-1.5 font-mono text-xs text-accent/80">{tagline}</p>
-            <p className="mt-4 flex-1 text-sm leading-relaxed text-muted">{description}</p>
+            <p className="mt-1.5 font-mono text-xs text-accent/80">{t(`projects.items.${id}.tagline`)}</p>
+            <p className="mt-4 flex-1 text-sm leading-relaxed text-muted">{t(`projects.items.${id}.description`)}</p>
 
             {/* Stack */}
             <div className="mt-5 flex flex-wrap gap-1.5">
